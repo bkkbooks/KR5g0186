@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR5g0186/HFL/v1
+canonical_location: https://kanripo.org/bkk/KR5g0186/HFL/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 上清太上九真中經絳生神丹訣
+  date: '2015-08-29 02:59:42.518929'
+  source:
+    repository: kanripo
+    path: KR5g0186
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+  edition:
+    short: HFL
+    label: 【正統道藏・涵芬樓版】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5g0186_000-HFL.yaml, hash: 'sha256:8c4f39ef1581a42ded1210866d67c08b1d0d18243d9a20b562389613211d95c6'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5g0186_000-HFL.markers.yaml, hash: 'sha256:4ff29f2164685b2eda0ab2b3c160afa15ce541b410488f29ae8a6f5b1515c2c1'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5g0186_HFL_000-001a
+    span:
+    - body
+    - 0
+    - 6499
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:3d36b6d57e99851a7303afb85460d44da65b7996c6b51e012d403f95bdd9c39e
